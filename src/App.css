@@ -1,0 +1,130 @@
+.frame {
+  border: 2px solid black;
+  padding: 20px;
+  width: 860px;
+  margin: 60px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: lightblue;
+  height: 10vh;
+  text-align: center;
+  
+}
+
+
+
+.Style {
+  text-align: left;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  padding: 0px 50px 20px 40px; /* top, right, bottom, left*/
+
+  
+
+
+
+  border: 2px solid black;
+  width: 800px;
+  margin: 60px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: lightblue;
+  height: 40vh;
+
+}
+
+
+
+
+.logo {
+  width: 60px;     
+  height: 60px;    
+  object-fit: cover; 
+  border-radius: 50%; 
+  margin-bottom: 100px;
+  margin-top: -105px;
+  margin-left: -250px;
+}
+
+.gallery {
+  width: 30px;     
+  height: 30px;    
+  object-fit: cover; 
+  border-radius: 50%; 
+  margin-bottom: 0px;
+  margin-top: -105px;
+  margin-left: -250px;
+   margin-right: -250px;
+}
+
+.notes {
+  width: 30px;     /*  width */
+  height: 30px;    /* height */
+  object-fit: cover; /* pantay */
+  border-radius: 50%; /* paraa lingin */
+  margin-bottom: -10px;
+  margin-top: -105px;
+  margin-left: -250px;
+    margin-right: -250px;
+}
+
+
+
+.imager {
+  border: 2px solid black;
+  padding: 10px;
+  width: 200px;
+  margin: 60px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: lightblue;
+  height: 10vh;
+  margin-top: 200px; 
+  margin-right: 0px;
+    margin-left: -40px;
+  text-align: center;
+
+
+}
+
+.noter {
+
+  border: 2px solid black;
+  padding: 10px;
+  width: 200px;
+  margin: 60px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: lightblue;
+  height: 10vh;
+  margin-top: 200px; 
+  margin-left: -200px;
+  text-align: center;
+
+
+
+}
+
+
+.needs-grid {
+  display: grid;
+  /* Creates two columns of equal width. Change to 1fr 1fr 1fr for three columns. */
+  grid-template-columns: repeat(2, 1fr); 
+  
+  /* Creates two rows. auto sets the size based on content, or you can use px/rem */
+  grid-template-rows: auto auto; 
+  
+  /* Adds spacing between your rows and columns */
+  gap: 10px; 
+  
+  /* Pushes the grid slightly below the "Your specific needs:" heading */
+  margin-top: 20px; 
+}
+
+/* Optional styling just to see your individual grid cells clearly */
+.grid-item {
+  background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent white background */
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px dashed #333;
+}
